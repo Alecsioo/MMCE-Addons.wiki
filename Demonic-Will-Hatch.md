@@ -68,7 +68,7 @@ primer.addWillInput(1, 1000, 100, 20000, "default");
 ```
 
 Where all the possible methods are defined:
-`@ZenMethod
+```@ZenMethod
     public static RecipePrimer addWillInput(RecipePrimer primer, int chunkRange, int amount, int minPerChunk, int maxPerChunk, String willType) {
         return addRequirement(primer, () -> RequirementWillMultiChunk.from(IOType.INPUT, chunkRange, amount, minPerChunk, maxPerChunk, willType));
     }
@@ -96,7 +96,7 @@ Where all the possible methods are defined:
     @ZenMethod
     public static RecipePrimer addWillOutput(RecipePrimer primer, int amount, String willType) {
         return addWillOutput(primer, 0, amount, 0, Integer.MAX_VALUE, willType);
-    }`
+    }```
 
 For example, if you want to use the last one you would do:
 `primer.addWillOutput(10, "default")`
