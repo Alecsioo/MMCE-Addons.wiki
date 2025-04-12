@@ -38,5 +38,5 @@ Below is an example of how to define a recipe that includes the Meteor Hatch req
 ### Additional Notes
 
 - This hatch can only be used in output mode.
-- Ensure that the specified catalyst item matches an existing meteor definition in Blood Magic; otherwise, the recipe will fail silently or cause unintended behavior.
-- This requirement does not consume the catalyst item—it is used as a reference, not an input.
+- Ensure that the specified catalyst item matches an existing meteor definition in Blood Magic; otherwise, the requirement will fail to load and throw an exception.
+- This requirement does not consume the catalyst item—it is used as an internal reference, not an input.
