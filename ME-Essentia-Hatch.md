@@ -3,7 +3,7 @@
 
 ## Overview
 
-ME Essentia Hatches allow for the direct input and output of Essentia to/from your digitalized Essentia system using Thaumic Energistics. 
+ME Essentia Hatches allow for the direct input and output of Essentia to/from your digitalized Essentia system using Thaumic Energistics. One hatch can support all types of registered essentia types, meaning you can have a recipe requiring all essentia types in the game and one single hatch will be able to process them all. 
 
 ## JSON Configuration Example
 
