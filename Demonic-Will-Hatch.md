@@ -96,7 +96,8 @@ Where all the possible methods are defined:
     @ZenMethod
     public static RecipePrimer addWillOutput(RecipePrimer primer, int amount, String willType) {
         return addWillOutput(primer, 0, amount, 0, Integer.MAX_VALUE, willType);
-    }```
+    }
+```
 
 For example, if you want to use the last one you would do:
 `primer.addWillOutput(10, "default")`
