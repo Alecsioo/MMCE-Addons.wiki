@@ -28,7 +28,7 @@ Below is an example of how to define a recipe that includes the Meteor Hatch req
   "io-type": "output",
   "item": "minecraft:iron_block"
 }
-
+```
 ### Explanation
 
 - **"type"**: The unique identifier for the meteor hatch requirement.
