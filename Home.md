@@ -1,12 +1,12 @@
 # Modular Machinery Addons – Wiki Home
 
-Welcome to the official documentation for **Modular Machinery Addons**, an extension mod designed to enhance the capabilities of **Modular Machinery: Community Edition (MMCE)**. This wiki provides comprehensive information on the features, usage, and configuration options available in the mod.
+Welcome to the Wiki for **Modular Machinery Addons**, an addon to **Modular Machinery: Community Edition (MMCE)**. This wiki provides information on the features, usage, and configuration options available in the mod with the plentiful hatches available, as well as the QOL wrench.
 
 ---
 
 ## Hatch Documentation
 
-Each custom hatch introduced by Modular Machinery Addons will have its own dedicated page within this wiki. These pages include:
+Each custom hatch has its own dedicated page within this wiki. These pages include:
 
 - A description of the hatch and its intended purpose
 - Example JSON / ZS recipes demonstrating correct usage
