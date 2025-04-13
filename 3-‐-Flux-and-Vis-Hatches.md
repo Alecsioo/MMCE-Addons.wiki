@@ -1,9 +1,11 @@
 
-# Flux and Vis Hatches Details
+# Flux and Vis Hatches
 
-## Flux Hatch
+The flux and Vis Hatches offer multiblocks the capability to have the two **Thaumcraft** chunk resources integrate into your recipes. 
 
-Flux hatches are used to I/O Thaumcraft Flux. They can be defined as follows:
+The flux hatch has 3 variants, the input and output respectively, and the scrubber, allowing you to just remove flux from the surrounding chunk/s. While the Vis hatch only has a input and output version.
+
+## Recipe JSON Example
 
 ```json
 {
@@ -13,86 +15,41 @@ Flux hatches are used to I/O Thaumcraft Flux. They can be defined as follows:
     "chunkRange": 2
 }
 ```
-
-### Explanation:
+ In this recipe:
 - **type**: Specifies the type of hatch as `flux`.
 - **io-type**: Specifies whether the flux hatch is an `input` or `output`. In this example, it is set to `output`.
 - **amount**: Defines how much flux is being transferred (in this case, 1000 units).
 - **chunkRange**: Defines the range of chunks the flux hatch will affect. In this case, it affects chunks within a range of 2.
 
-### ZenScript Example for Flux:
+### Multi-Chunk Behavior
 
-```zen
-@ZenMethod
-public static RecipePrimer addFluxInput(RecipePrimer primer, float amount, int chunkRange) {
-    return addRequirement(primer, () -> RequirementFlux.from(IOType.INPUT, chunkRange, amount));
-}
+The flux and vis Input and Output Hatches support multi-chunk behavior. This means the hatch can apply its requirements across multiple chunks in the world. If multiple chunks are involved, the total required amount of flux or vis Will is split across the chunks.
 
-@ZenMethod
-public static RecipePrimer addFluxInput(RecipePrimer primer, float amount) {
-    return addFluxInput(primer, amount, 0);
-}
+    All chunks must be loaded for the hatch to operate. If any chunk in the range is unloaded, the hatch will not function.
+    The required amount is distributed evenly across all loaded chunks in the specified range.
+    If a requirement (e.g., a limit) is applied, all chunks must satisfy it for the hatch to work.
 
-@ZenMethod
-public static RecipePrimer addFluxOutput(RecipePrimer primer, float amount, int chunkRange) {
-    return addRequirement(primer, () -> RequirementFlux.from(IOType.OUTPUT, chunkRange, amount));
-}
 
-@ZenMethod
-public static RecipePrimer addFluxOutput(RecipePrimer primer, float amount) {
-    return addFluxOutput(primer, amount, 0);
-}
+## ZS Integration
+
+In **ZenScript (ZS)**, you can use multiple overloads for adding Flux or Vis Input and Output to your recipes using the following:
+
+```
+// FLUX
+>>> PLACE CODE HERE <<<
+
+// VIS
+>>> PLACE CODE HERE <<<
+
+```
+("Primer" being whatever you want to name the val, of course.)
+
+Here’s an example of how to use the ZenScript methods for adding flux and Vis
+
 ```
 
-- **addFluxInput**: Adds a flux input requirement with a specified amount and chunk range.
-- **addFluxOutput**: Adds a flux output requirement with a specified amount and chunk range.
-- The second version of the methods allows you to omit the chunk range, defaulting it to 0.
+import mods.modularmachinery.RecipeBuilder;
 
----
+val primer = >>CODE HERE ... PLACE CODE FOR BOTH FLUX AND VIS? <<
 
-## Vis Hatch
-
-Vis hatches are used for Thaumcraft Vis I/O. They can be defined as follows:
-
-```json
-{
-    "type": "modularmachineryaddons:vis",
-    "io-type": "input",
-    "amount": 50,
-    "chunkRange": 1
-}
 ```
-
-### Explanation:
-- **type**: Specifies the type of hatch as `vis`.
-- **io-type**: Specifies whether the vis hatch is an `input` or `output`. In this example, it is set to `input`.
-- **amount**: Defines how much vis is being transferred (in this case, 50 units).
-- **chunkRange**: Defines the range of chunks the vis hatch will affect. In this case, it affects chunks within a range of 1.
-
-### ZenScript Example for Vis:
-
-```zen
-@ZenMethod
-public static RecipePrimer addVisInput(RecipePrimer primer, float amount, int chunkRange) {
-    return addRequirement(primer, () -> RequirementVis.from(IOType.INPUT, chunkRange, amount));
-}
-
-@ZenMethod
-public static RecipePrimer addVisInput(RecipePrimer primer, float amount) {
-    return addVisInput(primer, amount, 0);
-}
-
-@ZenMethod
-public static RecipePrimer addVisOutput(RecipePrimer primer, float amount, int chunkRange) {
-    return addRequirement(primer, () -> RequirementVis.from(IOType.OUTPUT, chunkRange, amount));
-}
-
-@ZenMethod
-public static RecipePrimer addVisOutput(RecipePrimer primer, float amount) {
-    return addVisOutput(primer, amount, 0);
-}
-```
-
-- **addVisInput**: Adds a vis input requirement with a specified amount and chunk range.
-- **addVisOutput**: Adds a vis output requirement with a specified amount and chunk range.
-- The second version of the methods allows you to omit the chunk range, defaulting it to 0.
