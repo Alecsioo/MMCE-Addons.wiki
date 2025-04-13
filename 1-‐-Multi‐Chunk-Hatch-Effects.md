@@ -24,4 +24,4 @@ Consider a recipe where the hatch requires a total of 90 flux to be processed. I
 
 - Multi-chunk behavior is only applicable to certain requirements. Where applicable, this will be mentioned in the requirement documentation.
 - All chunks in the specified range must be loaded.
-- The chunk range is configurable, but keep in mind that larger ranges will demand more system resources.
+- The chunk range is configurable, but keep in mind that larger ranges will demand more system resources and more chunks to be constantly loaded to function.
