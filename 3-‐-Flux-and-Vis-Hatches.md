@@ -8,15 +8,24 @@ The flux hatch has 3 variants, the input and output respectively, and the scrubb
 ## Recipe JSON Example
 
 ```json
+// FLUX
 {
     "type": "modularmachineryaddons:flux",
     "io-type": "output",
     "amount": 1000,
     "chunkRange": 2
 }
+
+// VIS
+{
+    "type": "modularmachineryaddons:vis",
+    "io-type": "output",
+    "amount": 1000,
+    "chunkRange": 2
+}
 ```
  In this recipe:
-- **type**: Specifies the type of hatch as `flux`.
+- **type**: Specifies the type of hatch as `flux`, or 'vis' for the second one.
 - **io-type**: Specifies whether the flux hatch is an `input` or `output`. In this example, it is set to `output`.
 - **amount**: Defines how much flux is being transferred (in this case, 1000 units).
 - **chunkRange**: Defines the range of chunks the flux hatch will affect. In this case, it affects chunks within a range of 2.
