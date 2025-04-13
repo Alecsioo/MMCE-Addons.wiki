@@ -1,21 +1,8 @@
 # Demonic Will Input and Output Hatches
 
-The **Demonic Will Input** and **Output Hatches** in **Modular Machinery Addons** are enhanced versions of the corresponding hatches found in **MMCE**. These hatches support multi-chunk behaviour.
+The **Demonic Will Input** and **Output Hatches** in **Modular Machinery Addons** are enhanced versions of the corresponding hatches found in **MMCE**. These hatches support multi-chunk behavior to allow multiblocks to spread will across multiple chunks, allowing less spamming of the same otherwise singular chunk hatch and multiblock. This includes having it function with ALL Demonic will types in Blood Magic. **Default, Corrosive, Destructive, Vengeful, and Steadfast.** These types are referenced in recipes when defining the required Demonic Will for input or output.
 
-## Features
-
-### Demonic Will Types
-The following are the available types:
-
-- **DEFAULT**
-- **CORROSIVE**
-- **DESTRUCTIVE**
-- **VENGEFUL**
-- **STEADFAST**
-
-These types are referenced in recipes when defining the required Demonic Will for input or output.
-
-### Recipe JSON Example
+## Recipe JSON Example
 
 You can define recipes for Demonic Will hatches in JSON format. Below is an example of how to define an **Output Hatch** using a multi-chunk configuration:
 
@@ -29,7 +16,6 @@ You can define recipes for Demonic Will hatches in JSON format. Below is an exam
     "chunkRange": 1
 }
 ```
-# Demonic Will Input and Output Hatches
 
 In this recipe:
 
@@ -52,9 +38,12 @@ The **Demonic Will Input and Output Hatches** support **multi-chunk behavior**. 
 - The required amount is distributed evenly across all loaded chunks in the specified range.
 - If a requirement (e.g., a limit) is applied, all chunks must satisfy it for the hatch to work.
 
-### ZS Integration
+## ZS Integration
 
-In **ZenScript (ZS)**, you can use multiple overloads for adding **Demonic Will Input** and **Output** to your recipes.
+In **ZenScript (ZS)**, you can use multiple overloads for adding **Demonic Will Input** and **Output** to your recipes using the following:
+
+``primer.addWillInput(amount, minPerChunk, maxPerChunk, willType)``
+("Primer" being whatever you want to name the val, of course.)
 
 Here’s an example of how to use the ZenScript methods for adding Demonic Will requirements:
 
@@ -66,38 +55,4 @@ import mods.modularmachinery.RecipeBuilder;
 val primer = RecipeBuilder.newBuilder("someUniqueRecipeName", "someMachineRegistryName", recipeTime);
 primer.addWillInput(1, 1000, 100, 20000, "default");
 ```
-
-Where all the possible methods are defined:
-```@ZenMethod
-    public static RecipePrimer addWillInput(RecipePrimer primer, int chunkRange, int amount, int minPerChunk, int maxPerChunk, String willType) {
-        return addRequirement(primer, () -> RequirementWillMultiChunk.from(IOType.INPUT, chunkRange, amount, minPerChunk, maxPerChunk, willType));
-    }
-
-    @ZenMethod
-    public static RecipePrimer addWillInput(RecipePrimer primer, int amount, int minPerChunk, int maxPerChunk, String willType) {
-        return addWillInput(primer, 0, amount, minPerChunk, maxPerChunk, willType);
-    }
-
-    @ZenMethod
-    public static RecipePrimer addWillInput(RecipePrimer primer, int amount, String willType) {
-        return addWillInput(primer, 0, amount, 0, Integer.MAX_VALUE, willType);
-    }
-
-    @ZenMethod
-    public static RecipePrimer addWillOutput(RecipePrimer primer, int chunkRange, int amount, int minPerChunk, int maxPerChunk, String willType) {
-        return addRequirement(primer, () -> RequirementWillMultiChunk.from(IOType.OUTPUT, chunkRange, amount, minPerChunk, maxPerChunk, willType));
-    }
-
-    @ZenMethod
-    public static RecipePrimer addWillOutput(RecipePrimer primer, int amount, int minPerChunk, int maxPerChunk, String willType) {
-        return addWillOutput(primer, 0, amount, minPerChunk, maxPerChunk, willType);
-    }
-
-    @ZenMethod
-    public static RecipePrimer addWillOutput(RecipePrimer primer, int amount, String willType) {
-        return addWillOutput(primer, 0, amount, 0, Integer.MAX_VALUE, willType);
-    }
-```
-
-For example, if you want to use the last one you would do:
-`primer.addWillOutput(10, "default")`
+**If you're curious (or a big nerd.) You can find all defined mentions here: **[here.](https://github.com/Alecsioo/MMCE-Addons/blob/master/src/main/java/github/alecsio/mmceaddons/common/integration/crafttweaker/AddonsPrimer.java)
