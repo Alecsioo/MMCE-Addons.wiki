@@ -42,9 +42,11 @@ The **Demonic Will Input and Output Hatches** support **multi-chunk behavior**. 
 
 In **ZenScript (ZS)**, you can use multiple overloads for adding **Demonic Will Input** and **Output** to your recipes using the following:
 
-```primer.addWillInput(amount, minPerChunk, maxPerChunk, willType)
+```
+primer.addWillInput(amount, minPerChunk, maxPerChunk, willType)
 
-primer.addWillOutput(amount, minPerChunk, maxPerChunk, willType)```
+primer.addWillOutput(amount, minPerChunk, maxPerChunk, willType)
+```
 ("Primer" being whatever you want to name the val, of course.)
 
 Here’s an example of how to use the ZenScript methods for adding Demonic Will requirements:
