@@ -24,19 +24,6 @@ Here is an example of the JSON configuration for an ME Essentia hatch with a spe
 - **aspect**: Defines the specific aspect being transferred (in this case, "terra").
 - **amount**: Defines how much Essentia is being transferred (in this case, 100 units).
 
-## ZenScript Example for Essentia Hatches 
+## ZS Integration
 
-```zen
-@ZenMethod
-public static RecipePrimer addEssentiaInput(RecipePrimer primer, String aspect, int amount) {
-    return addRequirement(primer, () -> RequirementEssentia.from(IOType.INPUT, aspect, amount));
-}
-
-@ZenMethod
-public static RecipePrimer addEssentiaOutput(RecipePrimer primer, String aspect, int amount) {
-    return addRequirement(primer, () -> RequirementEssentia.from(IOType.OUTPUT, aspect, amount));
-}
-```
-
-- **addEssentiaInput**: Adds an Essentia input requirement with a specified aspect and amount.
-- **addEssentiaOutput**: Adds an Essentia output requirement with a specified aspect and amount.
+Information on how to add requirements through ZenScript can be found [here](https://github.com/Alecsioo/MMCE-Addons/wiki/0-%E2%80%90-Notes-on-ZenScript-integration)
