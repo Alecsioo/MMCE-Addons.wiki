@@ -34,12 +34,11 @@ The flux hatch has 3 variants, the input and output respectively, and the scrubb
 
 ### Multi-Chunk Behavior
 
-The flux and vis Input and Output Hatches support multi-chunk behavior. This means the hatch can apply its requirements across multiple chunks in the world. If multiple chunks are involved, the total required amount of flux or vis Will is split across the chunks.
+The **Flux and Vis I/O Hatches** support **multi-chunk behavior**. This means the hatches can apply its requirements across multiple chunks in the world. If multiple chunks are involved, the total required amount of Demonic Will is split across the chunks.
 
-    All chunks must be loaded for the hatch to operate. If any chunk in the range is unloaded, the hatch will not function.
-    The required amount is distributed evenly across all loaded chunks in the specified range.
-    If a requirement (e.g., a limit) is applied, all chunks must satisfy it for the hatch to work.
-
+- **All chunks must be loaded** for the hatch to operate. If any chunk in the range is unloaded, the hatch will not function.
+- The required amount is distributed evenly across all loaded chunks in the specified range.
+- If a requirement (e.g., a limit) is applied, all chunks must satisfy it for the hatch to work.
 
 ## ZS Integration
 
