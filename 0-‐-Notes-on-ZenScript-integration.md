@@ -1,5 +1,5 @@
 Most requirements introduced by this addon can be specified through ZenScript—except for meteor requirements.
-I could go over all the ways you can define a requirement in ZS, but it's probably better if I teach you how to read the [AddonsPrimer](https://github.com/Alecsioo/MMCE-Addons/blob/f474832b3da6a8244ccff1fb3df754eb07880552/src/main/java/github/alecsio/mmceaddons/common/integration/crafttweaker/AddonsPrimer.java)class instead.
+I could go over all the ways you can define a requirement in ZS, but it's probably better if I teach you how to read the [AddonsPrimer](https://github.com/Alecsioo/MMCE-Addons/blob/f474832b3da6a8244ccff1fb3df754eb07880552/src/main/java/github/alecsio/mmceaddons/common/integration/crafttweaker/AddonsPrimer.java) class instead.
 
 You'll probably start your script by importing RecipeBuilder and creating an instance of it:
 
