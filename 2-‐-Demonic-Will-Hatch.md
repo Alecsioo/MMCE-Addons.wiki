@@ -42,14 +42,4 @@ The **Demonic Will Input and Output Hatches** support **multi-chunk behavior**. 
 
 ## ZS Integration
 
-Here’s an example of how to use the ZenScript methods for adding Demonic Will requirements:
-
-#### Input Example:
-
-```zenscript
-import mods.modularmachinery.RecipeBuilder;
-
-val primer = RecipeBuilder.newBuilder("someUniqueRecipeName", "someMachineRegistryName", recipeTime);
-primer.addWillInput(1, 1000, 100, 20000, "default");
-```
-**You can find all defined methods here: **[here.](https://github.com/Alecsioo/MMCE-Addons/blob/master/src/main/java/github/alecsio/mmceaddons/common/integration/crafttweaker/AddonsPrimer.java)
+Information on how to add requirements through ZenScript can be found [here](https://github.com/Alecsioo/MMCE-Addons/wiki/0-%E2%80%90-Notes-on-ZenScript-integration)
