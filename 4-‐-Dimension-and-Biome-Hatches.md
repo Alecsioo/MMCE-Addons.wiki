@@ -52,13 +52,6 @@ A **Biome Hatch** is similar to the dimension hatch, but with a focus on the bio
 - **io-type**: Defines whether the requirement is for input (`"input"`).
 - **biomeRegistryName**: The registry name of the biome to check for (e.g., `"minecraft:desert"`).
 
-### ZS Integration for Biome Hatch:
+## ZS Integration
 
-```zenscript
-@ZenMethod
-public static RecipePrimer addBiomeInput(RecipePrimer primer, String biomeRegistryName) {
-    return addRequirement(primer, () -> RequirementBiome.from(IOType.INPUT, biomeRegistryName));
-}
-```
-
-You can add a biome requirement in ZenScript using the above method, where `biomeRegistryName` is the name of the biome you want to use (e.g., `"minecraft:desert"`).
+Information on how to add requirements through ZenScript can be found [here](https://github.com/Alecsioo/MMCE-Addons/wiki/0-%E2%80%90-Notes-on-ZenScript-integration)
