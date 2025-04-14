@@ -9,7 +9,7 @@ import mods.modularmachinery.RecipeBuilder;
 val builder = RecipeBuilder.newBuilder("someUniqueRecipeName", "someMachineRegistryName", recipeTime);
 ```
 
-To find all the possible methods you can use, navigate to the [AddonsPrimer](https://github.com/Alecsioo/MMCE-Addons/blob/f474832b3da6a8244ccff1fb3df754eb07880552/src/main/java/github/alecsio/mmceaddons/common/integration/crafttweaker/AddonsPrimer.javam) class.
+To find all the possible methods you can use, navigate to the [AddonsPrimer](https://github.com/Alecsioo/MMCE-Addons/blob/f474832b3da6a8244ccff1fb3df754eb07880552/src/main/java/github/alecsio/mmceaddons/common/integration/crafttweaker/AddonsPrimer.java) class.
 There, you’ll likely see what looks like a bunch of Java gibberish. Don’t worry—I’ll help you translate some of that Java gibberish into slightly more cryptic ZS gibberish!
 
 Given any @ZenMethod signature like the following:
