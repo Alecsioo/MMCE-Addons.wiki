@@ -24,18 +24,9 @@ Here is an example of the JSON configuration for a scrubber hatch:
 - **io-type**: Specifies the input/output type, for this hatch it must be input.
 - **chunkRange**: Defines the range of chunks the scrubber will affect. In this case, it affects chunks in a range of 3.
 
-## ZenScript Example
+## ZS Integration
 
-Here’s how you can add the scrubber hatch using ZenScript:
-
-```zen
-@ZenMethod
-public static RecipePrimer addScrubber(RecipePrimer primer, int chunkRange) {
-    return addRequirement(primer, () -> RequirementScrubber.from(chunkRange));
-}
-```
-
-This method creates a scrubber hatch by adding a requirement that defines the chunk range for the scrubber.
+Information on how to add requirements through ZenScript can be found [here](https://github.com/Alecsioo/MMCE-Addons/wiki/0-%E2%80%90-Notes-on-ZenScript-integration)
 
 ## Limitations
 
