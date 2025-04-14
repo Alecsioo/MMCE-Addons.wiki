@@ -6,7 +6,7 @@ Some requirements in **Modular Machinery Addons**, specifically those related to
 
 When a hatch is configured to use multi-chunk behavior, it operates as follows:
 
-1. **Chunk Range Determination**: Starting from the chunk where the hatch is placed, the system calculates the surrounding chunks within the defined range in the requirement.
+1. **Chunk Range Determination**: Starting from **the chunk where the hatch is placed**, the system calculates the surrounding chunks within the defined range in the requirement.
 
 2. **All Chunks Must Be Loaded**: For multi-chunk behavior to work, **all chunks in the range must be loaded**. If any chunk within the range is unloaded, the hatch will not process any of the chunks.
 
