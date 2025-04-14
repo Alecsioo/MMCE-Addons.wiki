@@ -7,16 +7,18 @@ The flux hatch has 3 variants, the input and output respectively, and the scrubb
 
 ## Recipe JSON Example
 
+**Flux**
 ```json
-// FLUX
 {
     "type": "modularmachineryaddons:flux",
     "io-type": "output",
     "amount": 1000,
     "chunkRange": 2
 }
+```
 
-// VIS
+**Vis**
+```json
 {
     "type": "modularmachineryaddons:vis",
     "io-type": "output",
@@ -40,25 +42,3 @@ The flux and vis Input and Output Hatches support multi-chunk behavior. This mea
 
 
 ## ZS Integration
-
-In **ZenScript (ZS)**, you can use multiple overloads for adding Flux or Vis Input and Output to your recipes using the following:
-
-```
-// FLUX
->>> PLACE CODE HERE <<<
-
-// VIS
->>> PLACE CODE HERE <<<
-
-```
-("Primer" being whatever you want to name the val, of course.)
-
-Here’s an example of how to use the ZenScript methods for adding flux and Vis
-
-```
-
-import mods.modularmachinery.RecipeBuilder;
-
-val primer = >>CODE HERE ... PLACE CODE FOR BOTH FLUX AND VIS? <<
-
-```
