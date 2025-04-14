@@ -21,17 +21,6 @@ A **Dimension Hatch** defines a dimension requirement. The multiblock should be 
 - **io-type**: Defines whether the requirement is for input (`"input"`).
 - **id**: The ID of the dimension. For example, `0` is the Overworld, `-1` is the Nether, and `1` is the End.
 
-### ZS Integration for Dimension Hatch:
-
-```zenscript
-@ZenMethod
-public static RecipePrimer addDimensionInput(RecipePrimer primer, int id) {
-    return addRequirement(primer, () -> RequirementDimension.from(IOType.INPUT, id));
-}
-```
-
-You can add a dimension requirement in ZenScript using the above method, where the `id` corresponds to the dimension's ID in Minecraft.
-
 ---
 
 ## Biome Hatch
