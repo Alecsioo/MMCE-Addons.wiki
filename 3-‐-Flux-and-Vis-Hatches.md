@@ -42,3 +42,5 @@ The flux and vis Input and Output Hatches support multi-chunk behavior. This mea
 
 
 ## ZS Integration
+
+Information on how to add requirements through ZenScript can be found [here](https://github.com/Alecsioo/MMCE-Addons/wiki/0-%E2%80%90-Notes-on-ZenScript-integration)
