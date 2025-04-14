@@ -42,8 +42,6 @@ The **Demonic Will Input and Output Hatches** support **multi-chunk behavior**. 
 
 ## ZS Integration
 
-In **ZenScript (ZS)**, there are multiple overloads for adding **Demonic Will Input** and **Output** to your recipes using the following:
-
 Here’s an example of how to use the ZenScript methods for adding Demonic Will requirements:
 
 #### Input Example:
