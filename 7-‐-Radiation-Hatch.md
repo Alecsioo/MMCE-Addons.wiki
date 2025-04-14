@@ -22,26 +22,6 @@ Radiation I/O hatches can be configured using JSON with the following properties
 - **amount**: The total amount of radiation to input or output.
 - **chunkRange**: Defines the range of chunks over which radiation will be input/output. A value of `0` means only the chunk the hatch is in will be affected. This must be a positive number.
 
-## ZS Integration for Radiation I/O Hatches
+## ZS Integration
 
-You can integrate Radiation I/O requirements in ZenScript using the following methods:
-
-### Radiation Input Example:
-
-```zenscript
-@ZenMethod
-public static RecipePrimer addRadiationInput(RecipePrimer primer, int chunkRange, int amount) {
-    return addRequirement(primer, () -> RequirementRadiation.from(IOType.INPUT, chunkRange, amount));
-}
-```
-
-### Radiation Output Example:
-
-```zenscript
-@ZenMethod
-public static RecipePrimer addRadiationOutput(RecipePrimer primer, int chunkRange, int amount) {
-    return addRequirement(primer, () -> RequirementRadiation.from(IOType.OUTPUT, chunkRange, amount));
-}
-```
-
-The ZenScript methods allow you to specify the amount of radiation and the chunk range for input and output requirements.
+Information on how to add requirements through ZenScript can be found [here](https://github.com/Alecsioo/MMCE-Addons/wiki/0-%E2%80%90-Notes-on-ZenScript-integration)
