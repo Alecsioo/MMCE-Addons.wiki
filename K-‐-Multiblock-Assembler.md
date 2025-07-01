@@ -1,4 +1,4 @@
-Available From: v2.0.0
+Available since: v2.0.0
 
 The Multiblock Assembler is an enhanced version of the MMCE assembler. It allows players to gather items from various sources to construct multiblocks more efficiently. Currently, the assembler supports the following sources:
 
