@@ -1,6 +1,15 @@
-The radiation sponge was mostly added as a debug tool, but decided to add it in.
-The way you acquire it is by tossing an inactive radiation sponge in a radiation-polluted chunk. The inactive sponge will not despawn and will absorb any radiation in the chunk.
-Once the absorbed radiation reaches the configured amount, the radiation sponge will be spawned.
-Right clicking with the radiation sponge will:
-* Clear the player radiation
-* Clear the chunk's radiation buffer and level
+Available since: v2.0.0
+
+The Radiation Sponge was originally added as a debug tool, but has since been included as a usable in-game item.
+
+## How to Obtain
+To acquire one, toss an Inactive Radiation Sponge into a radiation-polluted chunk. The inactive sponge will not despawn and will gradually absorb radiation from the chunk.
+
+Once it absorbs a configured amount of radiation, it will transform into an active Radiation Sponge.
+
+## Usage
+Right-clicking with the Radiation Sponge will:
+
+* Clear the player's radiation
+
+* Clear the chunk's radiation buffer and radiation level
