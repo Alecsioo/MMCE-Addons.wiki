@@ -3,7 +3,7 @@
 
 ## Scrubber Hatch Rework (v2.0.0 and above)
 
-For an overview of how scrubber hatches worked previously, please refer to the Legacy section below.
+For an overview of how scrubber hatches worked previously and recipe setup, please refer to the Legacy section below.
 
 Starting from v2.0.0, scrubber hatches have been reworked to better integrate with the NuclearCraft radiation handling system. Scrubbers now manage radiation more effectively than before. While this improves behavior overall, there are still some edge cases where radiation may leak: for example, between recipe cycles or after a world restart.
 
