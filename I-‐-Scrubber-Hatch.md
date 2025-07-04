@@ -11,14 +11,15 @@ Under the hood, scrubbing is now managed through a cache system: a saved mapping
 
 Since this is an integration between two very different systems, one designed to work on a per-tick basis, and the other running asynchronously without guaranteeing updates every tick, there are certain situations where radiation might still spread unexpectedly:
 
-Between recipes:
-When a scrubber starts working, it adds itself to the cache to signal: “I’m scrubbing this chunk.” When the recipe ends, the scrubber flushes its internal list of scrubbed chunks. This creates a small time window between recipes where the NC radiation handler may see that the scrubber is not handling a given chunk, as the list will only be rebuilt when the next recipe starts.
+* Between recipes:
+ When a scrubber starts working, it adds itself to the cache to signal: “I’m scrubbing this chunk.” When the recipe ends, the scrubber flushes its
+internal list of scrubbed chunks. This creates a small time window between recipes where the NC radiation handler may see that the scrubber is not handling a given chunk, as the list will only be rebuilt when the next recipe starts.
 
-On world restart:
-At startup, all scrubber hatches must re-add themselves to the cache. During this initialization phase, there may be a brief window where the NC handler spreads radiation while the scrubbers are still registering.
+* On world restart:
+ At startup, all scrubber hatches must re-add themselves to the cache. During this initialization phase, there may be a brief window where the NC handler spreads radiation while the scrubbers are still registering.
 
-Important:
-For performance reasons and to minimize the edge cases mentioned above, it is recommended to use longer recipes. This reduces how often the cache needs to be updated and helps keep scrubbing consistent.
+**Important:**
+**For performance reasons and to minimize the edge cases mentioned above, it is recommended to use longer recipes. This reduces how often the cache needs to be updated and helps keep scrubbing consistent.**
 
 ### Legacy (for V1.0.2 and below)
 ## Overview
