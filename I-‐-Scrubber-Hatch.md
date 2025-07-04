@@ -21,6 +21,8 @@ internal list of scrubbed chunks. This creates a small time window between recip
 **Important:**
 **For performance reasons and to minimize the edge cases mentioned above, it is recommended to use longer recipes. This reduces how often the cache needs to be updated and helps keep scrubbing consistent.**
 
+A new command (/getScrubbedChunksCacheInfo) has been added to provide a dump of the cache contents, which should allow to quickly check its state for debugging purposes.
+
 ### Legacy (for V1.0.2 and below)
 ## Overview
 
