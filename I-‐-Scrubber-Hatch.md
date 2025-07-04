@@ -1,8 +1,7 @@
 
 # Scrubber Hatch Details
 
-Available since: V2.0.0
-## Scrubber Hatch Rework
+## Scrubber Hatch Rework (v2.0.0 and above)
 
 For an overview of how scrubber hatches worked previously, please refer to the Legacy section below.
 
