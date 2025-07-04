@@ -5,7 +5,7 @@
 
 Scrubber hatches work similarly to radiation hatches, but with the following key differences:
 - The chunk radiation buffer and level are set to `0`.
-- No requirements are checked before crafting the scrubber hatch (the recipe will always run regardless of the amount of radiation in the chunk).
+- The recipe will always run regardless of the amount of radiation in the chunk.
 
 ## JSON Configuration Example
 
