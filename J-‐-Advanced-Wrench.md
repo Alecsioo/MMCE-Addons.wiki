@@ -30,3 +30,4 @@ Manually building this JSON can be time-consuming. The Advanced Wrench improves 
 ## Notes
 
 - Corner blocks used to define the area do **not** have to be part of the actual multiblock structure. The wrench only needs them temporarily to register their position, meaning once selected, you may safely remove them before finalizing the selection.
+- Sometimes, dumping the NBT of all the TEs in the multiblock might not be necessary. For this reason, there's a setting under the mod options which allows to stop NBT from being included in the machine JSON.
