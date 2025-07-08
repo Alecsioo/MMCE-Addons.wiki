@@ -1,10 +1,9 @@
-Available since: v2.0.0
+Available since: v1.1.0
 
 The Multiblock Disassembler is the counterpart to the assembler, designed to deconstruct multiblocks and return their components by pulling them into external systems. Like the assembler, it can interface with multiple sources depending on the active mods. Specifically, the disassembler supports the following destinations:
+* EMC network
 
 * ME system
-
-* EMC network
 
 * Player inventory
 
