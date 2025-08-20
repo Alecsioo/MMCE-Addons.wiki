@@ -41,3 +41,6 @@ Below is an example of how to define a recipe that includes the Meteor Hatch req
 - Ensure that the specified catalyst item matches an existing meteor definition in Blood Magic; otherwise, the requirement will fail to load and throw an exception.
 - This requirement does not consume the catalyst item—it is used as an internal reference, not an input.
 - In order to prevent the hatch from continuously summoning meteors, I hardcoded the requirement that there must be at most one block between the hatch and the sky (max height, 256). This should allow players to position the usual block of obsidian to stop the meteor, while also ensuring that the hatch doesn’t endlessly spawn meteors.
+
+### Since 1.2.0
+The meteors were sometimes clipping through blocks or being interrupted by entities hitting the meteor. For this reason, from 1.2.0 onwards, the meteor will ignore collisions with entities and will fall at a hardcoded position, regardless of where it actually lands. The position where it spawns is either the hatch position, or the position of the single block that is allowed between the hatch and the sky.
