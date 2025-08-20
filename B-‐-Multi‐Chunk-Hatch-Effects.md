@@ -20,6 +20,9 @@ Consider a recipe where the hatch requires a total of 90 flux to be processed. I
 
 - The total of 90 flux is divided equally, with each of the 9 chunks responsible for processing 10 flux.
 
+## Since v.1.2.0
+Multi chunk input requirements have been reworked. Now, each chunk can contribute as much as possible towards the requirement. For example, if the recipe requires 90 flux to be processed, the chunk range is 1, and 2 of the 9 affected chunks have 45 flux in them each, the recipe will work.
+
 ## Notes
 
 - Multi-chunk behavior is only applicable to certain requirements. Where applicable, this will be mentioned in the requirement documentation.
